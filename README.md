@@ -1,6 +1,6 @@
 # Steed
 
-Server-side Fabric mod for Minecraft **26.2** that makes horses actually worth using. Vanilla clients
+Server-side Fabric mod for Minecraft **26.3** that makes horses actually worth using. Vanilla clients
 need nothing installed: no client half, no resource pack.
 
 ## What it does
@@ -57,7 +57,7 @@ are logged on the server (`Steed: …`) with the exact reason.
 
 ## Requirements
 
-* Minecraft 26.2, Fabric Loader ≥ 0.19.0, Java 25
+* Minecraft 26.3, Fabric Loader ≥ 0.19.0, Java 25
 * the jar goes into the server's `mods/`; vanilla clients join as usual
 
 ## Changes
